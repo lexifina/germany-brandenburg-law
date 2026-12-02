@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Brandenburg: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-01 07:40 UTC, BRAVORS (Landesregierung Brandenburg): 67 Adressen gelesen; 0 hinzugefügt, 38 geändert, 0 entfernt; Änderungen gefunden; 573 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-02 07:38 UTC, BRAVORS (Landesregierung Brandenburg): 67 Adressen gelesen; 0 hinzugefügt, 38 geändert, 0 entfernt; Änderungen gefunden; 574 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [BRAVORS (Landesregierung Brandenburg)](https://bravors.brandenburg.de) | `<act>/` | täglich | 2026-12-01 07:40 UTC | Änderungen gefunden | beobachtet |
+| [BRAVORS (Landesregierung Brandenburg)](https://bravors.brandenburg.de) | `<act>/` | täglich | 2026-12-02 07:38 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 07:16](checks/2026-12.md#de-bravors-20261202t071617z) | bravors | 67 | 0 | 38 | 0 | 574 (0) | Änderungen gefunden | — |
 | [2026-12-01 07:18](checks/2026-12.md#de-bravors-20261201t071828z) | bravors | 67 | 0 | 38 | 0 | 573 (0) | Änderungen gefunden | — |
 | [2026-11-30 07:16](checks/2026-11.md#de-bravors-20261130t071656z) | bravors | 67 | 0 | 38 | 0 | 573 (0) | Änderungen gefunden | — |
 | [2026-11-29 07:15](checks/2026-11.md#de-bravors-20261129t071513z) | bravors | 67 | 0 | 38 | 0 | 573 (0) | Änderungen gefunden | — |
