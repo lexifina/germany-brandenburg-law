@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Brandenburg only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-02 07:38 UTC, BRAVORS (Brandenburg state government): 67 addresses read; 0 added, 38 changed, 0 removed; changes found; 574 not published, 0 of them with no reason.
+**Last check:** 2026-12-03 07:40 UTC, BRAVORS (Brandenburg state government): 67 addresses read; 0 added, 38 changed, 2 removed; changes found; 573 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BRAVORS (Brandenburg state government)](https://bravors.brandenburg.de) | `<act>/` | daily | 2026-12-02 07:38 UTC | changes found | watched |
+| [BRAVORS (Brandenburg state government)](https://bravors.brandenburg.de) | `<act>/` | daily | 2026-12-03 07:40 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-03 07:18](checks/2026-12.md#de-bravors-20261203t071805z) | bravors | 67 | 0 | 38 | 2 | 573 (0) | changes found `publish-lag` | — |
 | [2026-12-02 07:16](checks/2026-12.md#de-bravors-20261202t071617z) | bravors | 67 | 0 | 38 | 0 | 574 (0) | changes found | — |
 | [2026-12-01 07:18](checks/2026-12.md#de-bravors-20261201t071828z) | bravors | 67 | 0 | 38 | 0 | 573 (0) | changes found | — |
 | [2026-11-30 07:16](checks/2026-11.md#de-bravors-20261130t071656z) | bravors | 67 | 0 | 38 | 0 | 573 (0) | changes found | — |
