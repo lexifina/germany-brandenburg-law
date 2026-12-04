@@ -1,13 +1,13 @@
 {
  "schema": "lexifina-trail-freshness/1",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "note": "How current this repository is, from its check trail (data/checks/): the day each official source was last read with every act held here checked against it. tools/checktrail.py reads the trail.",
- "checked_against_official_source": "2026-12-03",
+ "checked_against_official_source": "2026-12-04",
  "totals": {
   "acts": 1123,
   "by_status": {
-   "current": 56,
-   "pending-change": 2,
+   "current": 54,
+   "pending-change": 4,
    "stale": 0,
    "unverified": 1065,
    "source-unavailable": 0
@@ -18,8 +18,8 @@
    "source": "bravors",
    "name": "BRAVORS (Brandenburg state government)",
    "state": "available",
-   "last_successful_check": "2026-12-03",
-   "last_successful_contact": "2026-12-03"
+   "last_successful_check": "2026-12-04",
+   "last_successful_contact": "2026-12-04"
   }
  ]
 }
