@@ -8,7 +8,7 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### BRAVORS (Landesregierung Brandenburg) · `germany/brandenburg/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-06 07:42 UTC**.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-07 07:37 UTC**.
 - Vorschriften hier: 1 123; aktuell gegenüber der Quelle: 1 113; an der Quelle geändert seit der Fassung hier: 10; nicht mehr an der Quelle: 0.
 - In diesem Lesen mit der Quelle verglichen: 58 der 1 123 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
 - Nicht veröffentlicht: 581 (an der Quelle geändert seit der Fassung hier: 10, von einer Prüfung zurückgehalten: 570, neu an der Quelle, hier noch nicht veröffentlicht: 1); ohne Grund: 0.
