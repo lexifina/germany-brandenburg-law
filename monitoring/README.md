@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Brandenburg: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-09 17:33 UTC, BRAVORS (Landesregierung Brandenburg): 67 Adressen gelesen; 0 hinzugefügt, 38 geändert, 1 entfernt; Änderungen gefunden; 582 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `publish-lag`.
+**Letzte Prüfung:** 2026-12-10 07:37 UTC, BRAVORS (Landesregierung Brandenburg): 67 Adressen gelesen; 0 hinzugefügt, 38 geändert, 0 entfernt; Änderungen gefunden; 582 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `publish-lag`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [BRAVORS (Landesregierung Brandenburg)](https://bravors.brandenburg.de) | `<act>/` | täglich | 2026-12-09 17:33 UTC | Änderungen gefunden | beobachtet |
+| [BRAVORS (Landesregierung Brandenburg)](https://bravors.brandenburg.de) | `<act>/` | täglich | 2026-12-10 07:37 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-10 07:15](checks/2026-12.md#de-bravors-20261210t071535z) | bravors | 67 | 0 | 38 | 0 | 582 (0) | Änderungen gefunden `publish-lag` | — |
 | [2026-12-09 17:11](checks/2026-12.md#de-bravors-20261209t171118z) | bravors | 67 | 0 | 38 | 1 | 582 (0) | Änderungen gefunden `publish-lag` | — |
 | [2026-12-08 07:16](checks/2026-12.md#de-bravors-20261208t071650z) | bravors | 67 | 0 | 38 | 0 | 582 (0) | Änderungen gefunden `publish-lag` | — |
 | [2026-12-07 07:15](checks/2026-12.md#de-bravors-20261207t071522z) | bravors | 67 | 0 | 38 | 0 | 581 (0) | Änderungen gefunden `publish-lag` | — |
