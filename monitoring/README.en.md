@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Brandenburg only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-11 07:41 UTC, BRAVORS (Brandenburg state government): 67 addresses read; 0 added, 38 changed, 0 removed; changes found; 583 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2026-12-12 07:37 UTC, BRAVORS (Brandenburg state government): 67 addresses read; 0 added, 38 changed, 0 removed; changes found; 584 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BRAVORS (Brandenburg state government)](https://bravors.brandenburg.de) | `<act>/` | daily | 2026-12-11 07:41 UTC | changes found | watched |
+| [BRAVORS (Brandenburg state government)](https://bravors.brandenburg.de) | `<act>/` | daily | 2026-12-12 07:37 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-12 07:15](checks/2026-12.md#de-bravors-20261212t071548z) | bravors | 67 | 0 | 38 | 0 | 584 (0) | changes found `publish-lag` | — |
 | [2026-12-11 07:19](checks/2026-12.md#de-bravors-20261211t071902z) | bravors | 67 | 0 | 38 | 0 | 583 (0) | changes found `publish-lag` | — |
 | [2026-12-10 07:15](checks/2026-12.md#de-bravors-20261210t071535z) | bravors | 67 | 0 | 38 | 0 | 582 (0) | changes found `publish-lag` | — |
 | [2026-12-09 17:11](checks/2026-12.md#de-bravors-20261209t171118z) | bravors | 67 | 0 | 38 | 1 | 582 (0) | changes found `publish-lag` | — |
