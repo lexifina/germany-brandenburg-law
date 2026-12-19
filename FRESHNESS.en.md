@@ -8,7 +8,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### BRAVORS (Brandenburg state government) · `germany/brandenburg/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-18 07:41 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-19 07:39 UTC**.
 - Acts held here: 1 123; current at the source: 1 106; changed at the source since the version held here: 17; no longer at the source: 0.
 - Compared with the source in this read: 58 of the 1 123 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 591 (changed at the source since the version held here: 17, held by a check: 570, new at the source, not published here yet: 4); with no reason: 0.
