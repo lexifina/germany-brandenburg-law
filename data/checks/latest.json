@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-21T07:42:57Z",
+ "generated": "2026-12-22T07:38:06Z",
  "latest": {
   "bravors|germany/brandenburg/acts": {
    "attempt": 1,
    "audit": null,
    "census": {
-    "checked": 58,
+    "checked": 38,
     "current": 1103,
     "gone": 0,
     "held": 1123,
@@ -15,75 +15,38 @@
     "repo": 1119,
     "source_in_scope": 1693
    },
-   "check_id": "de-bravors-20261221T071451Z",
+   "check_id": "de-bravors-20261222T071647Z",
    "commits": null,
    "corpus": "germany/brandenburg/acts",
    "error": null,
-   "finished": "2026-12-21T07:36:54Z",
+   "finished": "2026-12-22T07:32:10Z",
    "flags": [
     {
-     "detail": "16 acts new or changed at the source over 7 days ago are not here yet",
+     "detail": "18 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
    "gap": 594,
-   "note": "BRAVORS (robots.txt Crawl-delay 20: one request every 20 s): the subject index of Gesetze and Verordnungen, and the history page of a thirtieth of the held acts a day (58 read; each act within 30 days); a history row the repository does not hold and the builder did not leave out (REPRODUCE.md, 1684 versions) is a new version",
+   "note": "BRAVORS (robots.txt Crawl-delay 20: one request every 20 s): the subject index of Gesetze and Verordnungen, and the history page of a thirtieth of the held acts a day (38 read; each act within 30 days); a history row the repository does not hold and the builder did not leave out (REPRODUCE.md, 1684 versions) is a new version",
    "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 67,
+   "requests": 47,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
     "changed": [
-     "/verordnungen/uebzustv",
-     "/verordnungen/uesggewbestv",
-     "/verordnungen/uevduengerecht",
-     "/verordnungen/ukv",
-     "/verordnungen/ustav_2021__2022__2023",
-     "/verordnungen/ustav_2024__2025__2026",
-     "/verordnungen/ustbeschzustv",
-     "/verordnungen/ustzulv_2016",
-     "/verordnungen/uvzv",
-     "/verordnungen/verf_antr_ifsg",
-     "/verordnungen/vermgdv_2016",
-     "/verordnungen/vevvbbg",
-     "/verordnungen/vinsofv",
-     "/verordnungen/voaendabgruebge_2016",
-     "/verordnungen/vowizustv",
-     "/verordnungen/vvvbbg",
-     "/verordnungen/waffgdv",
-     "/verordnungen/waldbefv",
-     "/verordnungen/wazv",
-     "/verordnungen/wbv",
-     "/verordnungen/weinrdv",
-     "/verordnungen/wissuv",
-     "/verordnungen/wizv",
-     "/verordnungen/woeinsparvertv",
-     "/verordnungen/wsg_erkner",
-     "/verordnungen/wsgkyritz",
-     "/verordnungen/zbbzuevmwe",
-     "/verordnungen/zbwv",
-     "/verordnungen/zenit_zv",
-     "/verordnungen/zensv_2022",
-     "/verordnungen/zsv",
-     "/verordnungen/zuesvbbg_2016",
-     "/verordnungen/zulassungszahlen_2026_2027",
-     "/verordnungen/zupakbbg_dv",
-     "/verordnungen/zusozv",
-     "/verordnungen/zustfinanzaemter_2018",
-     "/verordnungen/zustuev_ag_sgb_ix_und_ag_sgb_xii",
-     "/verordnungen/zuvosgb_2016"
+     "/verordnungen/zwstv"
     ],
     "removed": []
    },
    "snapshot": null,
    "source": "bravors",
-   "started": "2026-12-21T07:14:51Z",
+   "started": "2026-12-22T07:16:47Z",
    "unexplained": 0,
    "verify": null
   }
