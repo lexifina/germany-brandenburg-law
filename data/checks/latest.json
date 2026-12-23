@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T07:38:06Z",
+ "generated": "2026-12-23T07:38:11Z",
  "latest": {
   "bravors|germany/brandenburg/acts": {
    "attempt": 1,
@@ -15,11 +15,11 @@
     "repo": 1119,
     "source_in_scope": 1693
    },
-   "check_id": "de-bravors-20261222T071647Z",
+   "check_id": "de-bravors-20261223T071657Z",
    "commits": null,
    "corpus": "germany/brandenburg/acts",
    "error": null,
-   "finished": "2026-12-22T07:32:10Z",
+   "finished": "2026-12-23T07:32:20Z",
    "flags": [
     {
      "detail": "18 acts new or changed at the source over 7 days ago are not here yet",
@@ -28,7 +28,7 @@
    ],
    "gap": 594,
    "note": "BRAVORS (robots.txt Crawl-delay 20: one request every 20 s): the subject index of Gesetze and Verordnungen, and the history page of a thirtieth of the held acts a day (38 read; each act within 30 days); a history row the repository does not hold and the builder did not leave out (REPRODUCE.md, 1684 versions) is a new version",
-   "outcome": "changed",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
@@ -39,14 +39,12 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "/verordnungen/zwstv"
-    ],
+    "changed": [],
     "removed": []
    },
    "snapshot": null,
    "source": "bravors",
-   "started": "2026-12-22T07:16:47Z",
+   "started": "2026-12-23T07:16:57Z",
    "unexplained": 0,
    "verify": null
   }
